@@ -45,9 +45,25 @@
 * Used to specify the x position.
 * Type: `int`
 
+<details>
+  <summary>Used in:</summary>
+
+  * `add()`
+  * `findPos()`
+
+</details>
+
 ## "y"
 * Used to specify the y position.
 * Type: `int`
+
+<details>
+  <summary>Used in:</summary>
+
+  * `add()`
+  * `findPos()`
+
+</details>
 
 ## "val"
 * Used to specify the value you wish to find/add
