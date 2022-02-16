@@ -26,17 +26,18 @@
 ## findFirst()
 * Usage:
     * findFirst([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
-* Returns: `array[]`
-    * `array[0]`: [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x")
-    * `array[1]`: [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y")
+* Returns: `array[x, y]`
 
 ## findAmmount()
 * Usage:
     * findAmmount([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
+* Returns: `int`
 
 ## findCol()
 * Usage:
     * findCol([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [c](https://github.com/Zachary99/gridThings/wiki/Arguments#"c"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
+* Returns: `int`
+    * `int` = [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y") position of [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val")
 
 ## findRow()
 * Usage:
