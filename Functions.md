@@ -27,8 +27,8 @@
 * Usage:
     * findFirst([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 * Returns: `array[x, y]`
-    * [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x") position of [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val")
-    * [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y") position of [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val")
+    * `x` position of `val`
+    * `y` position of `val`
 
 ## findAmmount()
 * Usage:
@@ -39,20 +39,21 @@
 * Usage:
     * findCol([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [c](https://github.com/Zachary99/gridThings/wiki/Arguments#"c"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 * Returns: `int`
-    * [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y") position of [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val")
+    * `y` position of `val`
 
 ## findRow()
 * Usage:
     * findRow([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [r](https://github.com/Zachary99/gridThings/wiki/Arguments#"r"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 * Returns: `int`
-    * [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x") position of [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val")
+    * `x` position of `val`
 
 ## findPos()
 * Usage:
     * findPos([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
-* Returns: `val' at position ([x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"))
+* Returns: `val' at position `(x, y)`
 
 
 ## destroy()
 * Usage:
     * destroy([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
+* Returns: `None`
