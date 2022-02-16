@@ -1,13 +1,10 @@
-# Arguments
-
-***
-
 ### id
 * Used to identify different grids
 * Type: `str`
-```
+
+```python:
 create("test")
-```python
+```
 * Creates a new grid with id "test"
 
 ### w
