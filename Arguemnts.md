@@ -5,17 +5,29 @@
     <summary>Used in:</summary>
 
     * `create()`
+
     * `add()`
+
     * `width()`
+
     * `height()`
+
     * `contains()`
+
     * `findFirst()`
+
     * `findAmmount()`
+
     * `findCol()`
+
     * `findRow()`
+
     * `findPos()`
+
     * `destroy()`
+
 </details>
+
 ## "w"
 * Used in create function to specify grid width
 * Type: `int`
