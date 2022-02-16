@@ -6,25 +6,15 @@
     <summary>Used in:</summary>
 
     * `create()`
-
     * `add()`
-
     * `width()`
-
     * `height()`
-
     * `contains()`
-
     * `findFirst()`
-
     * `findAmmount()`
-
     * `findCol()`
-
     * `findRow()`
-
     * `findPos()`
-
     * `destroy()`
 
 </details>
