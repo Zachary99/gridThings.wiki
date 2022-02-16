@@ -50,7 +50,7 @@
 ## findPos()
 * Usage:
     * findPos([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
-* Returns: `val' at position `(x, y)`
+* Returns: `val` at position `(x, y)`
 
 
 ## destroy()
