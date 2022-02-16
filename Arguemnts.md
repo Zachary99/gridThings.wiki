@@ -57,6 +57,20 @@
 * specifies the column (aka x cord)
 * Type: `int`
 
+<details>
+  <summary>Used in:</summary>
+
+  * `findCol()`
+
+</details>
+
 ## "r"
 * specifies the row (aka y cord)
 * Type: `int`
+
+<details>
+  <summary>Used in:</summary>
+
+  * `findRow()`
+
+</details>
