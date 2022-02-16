@@ -5,17 +5,17 @@
 <details>
   <summary>Used in:</summary>
 
-  * `create()`
-  * `add()`
-  * `width()`
-  * `height()`
-  * `contains()`
-  * `findFirst()`
-  * `findAmmount()`
-  * `findCol()`
-  * `findRow()`
-  * `findPos()`
-  * `destroy()`
+  * [`create()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"create()")
+  * [`add()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"add()")
+  * [`width()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"width()")
+  * [`height()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"height()")
+  * [`contains()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"contains()")
+  * [`findFirst()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findFirst()")
+  * [`findAmmount()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findAmmount()")
+  * [`findCol()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findCol()")
+  * [`findRow()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findRow()")
+  * [`findPos()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findPos()")
+  * [`destroy()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"destroy()")
 
 </details>
 
@@ -26,7 +26,7 @@
 <details>
   <summary>Used in:</summary>
 
-  * `create()`
+  * [`create()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"create()")
 
 </details>
 
@@ -37,7 +37,7 @@
 <details>
   <summary>Used in:</summary>
 
-  * `create()`
+  * [`create()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"create()")
 
 </details>
 
@@ -48,8 +48,8 @@
 <details>
   <summary>Used in:</summary>
 
-  * `add()`
-  * `findPos()`
+  * [`add()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"add()")
+  * [`findPos()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findPos()")
 
 </details>
 
@@ -60,8 +60,8 @@
 <details>
   <summary>Used in:</summary>
 
-  * `add()`
-  * `findPos()`
+  * [`add()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"add()")
+  * [`findPos()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findPos()")
 
 </details>
 
@@ -72,12 +72,12 @@
 <details>
   <summary>Used in:</summary>
 
-  * `add()`
-  * `contains()`
-  * `findFirst()`
-  * `findAmmount()`
-  * `findCol()`
-  * `findRow()`
+  * [`add()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"add()")
+  * [`contains()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"contains()")
+  * [`findFirst()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findFirst()")
+  * [`findAmmount()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findAmmount()")
+  * [`findCol()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findCol()")
+  * [`findRow()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findRow()")
 
 </details>
 
@@ -88,7 +88,7 @@
 <details>
   <summary>Used in:</summary>
 
-  * `findCol()`
+  * [`findCol()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findCol()")
 
 </details>
 
@@ -99,6 +99,6 @@
 <details>
   <summary>Used in:</summary>
 
-  * `findRow()`
+  * [`findRow()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findRow()")
 
 </details>
