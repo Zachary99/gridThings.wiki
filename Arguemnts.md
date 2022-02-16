@@ -69,6 +69,18 @@
 * Used to specify the value you wish to find/add
 * Type: `any`
 
+<details>
+  <summary>Used in:</summary>
+
+  * `add()`
+  * `contains()`
+  * `findFirst()`
+  * `findAmmount()`
+  * `findCol()`
+  * `findRow()``
+
+</details>
+
 ## "c"
 * specifies the column (aka x cord)
 * Type: `int`
