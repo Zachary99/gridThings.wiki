@@ -1,7 +1,8 @@
 ## "id"
 * Used to identify different grids
 * Type: `str'
-* Used in:
+<details>
+    <summery>Used in:</summery>
     * `create()`
     * `add()`
     * `width()`
@@ -13,7 +14,7 @@
     * `findRow()`
     * `findPos()`
     * `destroy()`
-
+</details>
 ## "w"
 * Used in create function to specify grid width
 * Type: `int`
