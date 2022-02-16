@@ -77,7 +77,7 @@
   * `findFirst()`
   * `findAmmount()`
   * `findCol()`
-  * `findRow()``
+  * `findRow()`
 
 </details>
 
