@@ -1,4 +1,4 @@
-### id
+## "id"
 * Used to identify different grids
 * Type: `str'
 * Used in:
@@ -14,30 +14,30 @@
     * `findPos()`
     * `destroy()`
 
-### w
+## "w"
 * Used in create function to specify grid width
 * Type: `int`
 
-### h
+## "h"
 * Used in create function to specify grid height
 * Type: `int`
 
-### x
+## "x"
 * Used to specify the x position.
 * Type: `int`
 
-### y
+## "y"
 * Used to specify the y position.
 * Type: `int`
 
-### val
+## "val"
 * Used to specify the value you wish to find/add
 * Type: `any`
 
-### c
+## "c"
 * specifies the column (aka x cord)
 * Type: `int`
 
-### r
+## "r"
 * specifies the row (aka y cord)
 * Type: `int`
