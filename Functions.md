@@ -6,22 +6,29 @@
 ## add()
 * Usage:
     * add([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
+* Returns: `None`
 
 ## width()
 * Usage:
     * width([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
+* Returns: `int`
 
 ## height()
 * Usage:
     * height([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
+* Returns `int`
 
 ## contains()
 * Usage:
     * contains([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
+* Returns: `bool`
 
 ## findFirst()
 * Usage:
     * findFirst([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
+* Returns: `array[]`
+    * `array[0]`: [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x")
+    * `array[1]`: [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y")
 
 ## findAmmount()
 * Usage:
