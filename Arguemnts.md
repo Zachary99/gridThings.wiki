@@ -23,9 +23,23 @@
 * Used in create function to specify grid width
 * Type: `int`
 
+<details>
+  <summary>Used in:</summary>
+
+  * `create()`
+
+</details>
+
 ## "h"
 * Used in create function to specify grid height
 * Type: `int`
+
+<details>
+  <summary>Used in:</summary>
+
+  * `create()`
+
+</details>
 
 ## "x"
 * Used to specify the x position.
