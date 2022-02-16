@@ -2,7 +2,8 @@
 * Used to identify different grids
 * Type: `str'
 <details>
-    <summery>Used in:</summery>
+    <summary>Used in:</summary>
+
     * `create()`
     * `add()`
     * `width()`
