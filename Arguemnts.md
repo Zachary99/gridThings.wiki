@@ -1,6 +1,6 @@
 ## "id"
 * Used to identify different grids
-* Type: `str'
+* Type: `str`
 
 <details>
     <summary>Used in:</summary>
