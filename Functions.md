@@ -1,7 +1,13 @@
-## create([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [w](https://github.com/Zachary99/gridThings/wiki/Arguments#"w"), [h](https://github.com/Zachary99/gridThings/wiki/Arguments#"h"))
+## create()
 
+* Usage:
+    create([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [w](https://github.com/Zachary99/gridThings/wiki/Arguments#"w"), [h](https://github.com/Zachary99/gridThings/wiki/Arguments#"h"))
+* Returns `None`
 
-## add([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
+## add()
+    
+* Usage:
+    add([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
 ## width([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
