@@ -1,11 +1,18 @@
 ### id
 * Used to identify different grids
-* Type: `str`
-
-```python:
-create("test")
-```
-* Creates a new grid with id "test"
+* Type: `str'
+* Used in:
+** `create()`
+** `add()`
+** `width()`
+** `height()`
+** `contains()`
+** `findFirst()`
+** `findAmmount()`
+** `findCol()`
+** `findRow()`
+** `findPos()`
+** `destroy()`
 
 ### w
 * Used in create function to specify grid width
