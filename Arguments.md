@@ -1,5 +1,5 @@
 ## "id"
-* Used to identify different grids
+* Identifies different grids
 * Type: `str`
 
 <details>
@@ -20,7 +20,7 @@
 </details>
 
 ## "w"
-* Used in create function to specify grid width
+* Grid width
 * Type: `int`
 
 <details>
@@ -31,7 +31,7 @@
 </details>
 
 ## "h"
-* Used in create function to specify grid height
+* Grid height
 * Type: `int`
 
 <details>
@@ -42,7 +42,7 @@
 </details>
 
 ## "x"
-* Used to specify the x position.
+* X position.
 * Type: `int`
 
 <details>
@@ -54,7 +54,7 @@
 </details>
 
 ## "y"
-* Used to specify the y position.
+* Y position.
 * Type: `int`
 
 <details>
@@ -66,7 +66,7 @@
 </details>
 
 ## "val"
-* Used to specify the value you wish to find/add
+* Value you wish to find/add
 * Type: `any`
 
 <details>
@@ -82,7 +82,7 @@
 </details>
 
 ## "c"
-* specifies the column (aka x cord)
+* Column (aka x cord)
 * Type: `int`
 
 <details>
@@ -93,7 +93,7 @@
 </details>
 
 ## "r"
-* specifies the row (aka y cord)
+* Row (aka y cord)
 * Type: `int`
 
 <details>
