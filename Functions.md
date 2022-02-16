@@ -1,31 +1,31 @@
 ## create([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [w](https://github.com/Zachary99/gridThings/wiki/Arguments#"w"), [h](https://github.com/Zachary99/gridThings/wiki/Arguments#"h"))
 
 
-## add()
+## add([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
-## width()
+## width([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
 
 
-## height()
+## height([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
 
 
-## contains()
+## contains([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
-## findFirst()
+## findFirst([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
-## findAmmount()
+## findAmmount([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
-## findCol()
+## findCol([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [c](https://github.com/Zachary99/gridThings/wiki/Arguments#"c"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
-## findRow()
+## findRow([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [r](https://github.com/Zachary99/gridThings/wiki/Arguments#"r"), [val](https://github.com/Zachary99/gridThings/wiki/Arguments#"val"))
 
 
-## findPos()
+## findPos([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"), [x](https://github.com/Zachary99/gridThings/wiki/Arguments#"x"), [y](https://github.com/Zachary99/gridThings/wiki/Arguments#"y"))
 
 
-## destroy()
+## destroy([id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id"))
