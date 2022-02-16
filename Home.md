@@ -12,8 +12,6 @@
 * [`findPos()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"findPos()")
 * [`destroy()`](https://github.com/Zachary99/gridThings/wiki/Arguments#"destroy()")
 
-***
-
 ## Arguments
 
 * [id](https://github.com/Zachary99/gridThings/wiki/Arguments#"id")
